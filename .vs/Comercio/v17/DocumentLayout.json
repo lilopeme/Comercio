@@ -1,0 +1,421 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lidlo\\source\\repos\\Comercio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|c:\\users\\lidlo\\source\\repos\\comercio\\xml\\facturaeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|solutionrelative:xml\\facturaeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|c:\\users\\lidlo\\source\\repos\\comercio\\models\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|solutionrelative:models\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|c:\\users\\lidlo\\source\\repos\\comercio\\controllers\\facturadetallecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|solutionrelative:controllers\\facturadetallecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|c:\\users\\lidlo\\source\\repos\\comercio\\controllers\\facturacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|solutionrelative:controllers\\facturacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|c:\\users\\lidlo\\source\\repos\\comercio\\dtos\\facturaenteradto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|solutionrelative:dtos\\facturaenteradto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|c:\\users\\lidlo\\source\\repos\\comercio\\dtos\\facturadetalledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|solutionrelative:dtos\\facturadetalledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|c:\\users\\lidlo\\source\\repos\\comercio\\mappers\\facturamapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|solutionrelative:mappers\\facturamapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|c:\\users\\lidlo\\source\\repos\\comercio\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|solutionrelative:controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|c:\\users\\lidlo\\source\\repos\\comercio\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|solutionrelative:models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|c:\\users\\lidlo\\source\\repos\\comercio\\models\\facturadetalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|solutionrelative:models\\facturadetalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|c:\\users\\lidlo\\source\\repos\\comercio\\services\\facturaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|solutionrelative:services\\facturaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|c:\\users\\lidlo\\source\\repos\\comercio\\services\\ifacturaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|solutionrelative:services\\ifacturaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|c:\\users\\lidlo\\source\\repos\\comercio\\dtos\\facturaevalidationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|solutionrelative:dtos\\facturaevalidationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|c:\\users\\lidlo\\source\\repos\\comercio\\xml\\facturaegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|solutionrelative:xml\\facturaegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|c:\\users\\lidlo\\source\\repos\\comercio\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|c:\\users\\lidlo\\source\\repos\\comercio\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|solutionrelative:models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|c:\\users\\lidlo\\source\\repos\\comercio\\models\\logaeat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|solutionrelative:models\\logaeat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|c:\\users\\lidlo\\source\\repos\\comercio\\models\\seriefacturacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|solutionrelative:models\\seriefacturacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|c:\\users\\lidlo\\source\\repos\\comercio\\dtos\\logaeatenterodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|solutionrelative:dtos\\logaeatenterodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|c:\\users\\lidlo\\source\\repos\\comercio\\dtos\\clienteenterodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|solutionrelative:dtos\\clienteenterodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|c:\\users\\lidlo\\source\\repos\\comercio\\dtos\\seriefacturacionenterodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|solutionrelative:dtos\\seriefacturacionenterodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|c:\\users\\lidlo\\source\\repos\\comercio\\dtos\\productoenterodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|solutionrelative:dtos\\productoenterodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|c:\\users\\lidlo\\source\\repos\\comercio\\services\\iclienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|solutionrelative:services\\iclienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|c:\\users\\lidlo\\source\\repos\\comercio\\services\\clienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|solutionrelative:services\\clienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|c:\\users\\lidlo\\source\\repos\\comercio\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7CADD7D-D6C8-4C23-A00D-FAB987928841}|Comercio.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FacturaEnteraDto.cs",
+              "DocumentMoniker": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Dtos\\FacturaEnteraDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\FacturaEnteraDto.cs",
+              "ToolTip": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Dtos\\FacturaEnteraDto.cs",
+              "RelativeToolTip": "Dtos\\FacturaEnteraDto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwBMAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T12:06:38.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FacturaController.cs",
+              "DocumentMoniker": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Controllers\\FacturaController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FacturaController.cs",
+              "ToolTip": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Controllers\\FacturaController.cs",
+              "RelativeToolTip": "Controllers\\FacturaController.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAmwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T17:24:26.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FacturaDetalleController.cs",
+              "DocumentMoniker": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Controllers\\FacturaDetalleController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FacturaDetalleController.cs",
+              "ToolTip": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Controllers\\FacturaDetalleController.cs",
+              "RelativeToolTip": "Controllers\\FacturaDetalleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T18:58:16.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FacturaeService.cs",
+              "DocumentMoniker": "C:\\Users\\lidlo\\source\\repos\\Comercio\\xml\\FacturaeService.cs",
+              "RelativeDocumentMoniker": "xml\\FacturaeService.cs",
+              "ToolTip": "C:\\Users\\lidlo\\source\\repos\\Comercio\\xml\\FacturaeService.cs",
+              "RelativeToolTip": "xml\\FacturaeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T14:45:12.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Factura.cs",
+              "DocumentMoniker": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Models\\Factura.cs",
+              "RelativeDocumentMoniker": "Models\\Factura.cs",
+              "ToolTip": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Models\\Factura.cs",
+              "RelativeToolTip": "Models\\Factura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T11:12:47.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FacturaDetalleDto.cs",
+              "DocumentMoniker": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Dtos\\FacturaDetalleDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\FacturaDetalleDto.cs",
+              "ToolTip": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Dtos\\FacturaDetalleDto.cs",
+              "RelativeToolTip": "Dtos\\FacturaDetalleDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T10:42:02.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FacturaMapper.cs",
+              "DocumentMoniker": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Mappers\\FacturaMapper.cs",
+              "RelativeDocumentMoniker": "Mappers\\FacturaMapper.cs",
+              "ToolTip": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Mappers\\FacturaMapper.cs",
+              "RelativeToolTip": "Mappers\\FacturaMapper.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T18:45:41.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClientesController.cs",
+              "DocumentMoniker": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Controllers\\ClientesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ClientesController.cs",
+              "ToolTip": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Controllers\\ClientesController.cs",
+              "RelativeToolTip": "Controllers\\ClientesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T10:39:26.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Models\\Cliente.cs",
+              "RelativeToolTip": "Models\\Cliente.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAwBUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T11:10:54.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FacturaDetalle.cs",
+              "DocumentMoniker": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Models\\FacturaDetalle.cs",
+              "RelativeDocumentMoniker": "Models\\FacturaDetalle.cs",
+              "ToolTip": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Models\\FacturaDetalle.cs",
+              "RelativeToolTip": "Models\\FacturaDetalle.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T11:13:08.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FacturaService.cs",
+              "DocumentMoniker": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Services\\FacturaService.cs",
+              "RelativeDocumentMoniker": "Services\\FacturaService.cs",
+              "ToolTip": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Services\\FacturaService.cs",
+              "RelativeToolTip": "Services\\FacturaService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowD8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T18:39:31.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IFacturaService.cs",
+              "DocumentMoniker": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Services\\IFacturaService.cs",
+              "RelativeDocumentMoniker": "Services\\IFacturaService.cs",
+              "ToolTip": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Services\\IFacturaService.cs",
+              "RelativeToolTip": "Services\\IFacturaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T18:40:58.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FacturaeValidationResult.cs",
+              "DocumentMoniker": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Dtos\\FacturaeValidationResult.cs",
+              "RelativeDocumentMoniker": "Dtos\\FacturaeValidationResult.cs",
+              "ToolTip": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Dtos\\FacturaeValidationResult.cs",
+              "RelativeToolTip": "Dtos\\FacturaeValidationResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T17:52:31.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lidlo\\source\\repos\\Comercio\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\lidlo\\source\\repos\\Comercio\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-14T14:44:39.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FacturaeGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\lidlo\\source\\repos\\Comercio\\xml\\FacturaeGenerator.cs",
+              "RelativeDocumentMoniker": "xml\\FacturaeGenerator.cs",
+              "ToolTip": "C:\\Users\\lidlo\\source\\repos\\Comercio\\xml\\FacturaeGenerator.cs",
+              "RelativeToolTip": "xml\\FacturaeGenerator.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAKIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T14:44:40.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SerieFacturacion.cs",
+              "DocumentMoniker": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Models\\SerieFacturacion.cs",
+              "RelativeDocumentMoniker": "Models\\SerieFacturacion.cs",
+              "ToolTip": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Models\\SerieFacturacion.cs",
+              "RelativeToolTip": "Models\\SerieFacturacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T11:31:19.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LogAEAT.cs",
+              "DocumentMoniker": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Models\\LogAEAT.cs",
+              "RelativeDocumentMoniker": "Models\\LogAEAT.cs",
+              "ToolTip": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Models\\LogAEAT.cs",
+              "RelativeToolTip": "Models\\LogAEAT.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T11:31:12.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Models\\Producto.cs",
+              "RelativeDocumentMoniker": "Models\\Producto.cs",
+              "ToolTip": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Models\\Producto.cs",
+              "RelativeToolTip": "Models\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T11:31:24.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LogAEATEnteroDto.cs",
+              "DocumentMoniker": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Dtos\\LogAEATEnteroDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\LogAEATEnteroDto.cs",
+              "ToolTip": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Dtos\\LogAEATEnteroDto.cs",
+              "RelativeToolTip": "Dtos\\LogAEATEnteroDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T12:07:00.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ClienteEnteroDto.cs",
+              "DocumentMoniker": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Dtos\\ClienteEnteroDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\ClienteEnteroDto.cs",
+              "ToolTip": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Dtos\\ClienteEnteroDto.cs",
+              "RelativeToolTip": "Dtos\\ClienteEnteroDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAkwA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T10:40:19.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SerieFacturacionEnteroDto.cs",
+              "DocumentMoniker": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Dtos\\SerieFacturacionEnteroDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\SerieFacturacionEnteroDto.cs",
+              "ToolTip": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Dtos\\SerieFacturacionEnteroDto.cs",
+              "RelativeToolTip": "Dtos\\SerieFacturacionEnteroDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T12:07:11.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProductoEnteroDto.cs",
+              "DocumentMoniker": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Dtos\\ProductoEnteroDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\ProductoEnteroDto.cs",
+              "ToolTip": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Dtos\\ProductoEnteroDto.cs",
+              "RelativeToolTip": "Dtos\\ProductoEnteroDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T12:07:06.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IClienteService.cs",
+              "DocumentMoniker": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Services\\IClienteService.cs",
+              "RelativeDocumentMoniker": "Services\\IClienteService.cs",
+              "ToolTip": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Services\\IClienteService.cs",
+              "RelativeToolTip": "Services\\IClienteService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T11:14:31.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ClienteService.cs",
+              "DocumentMoniker": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Services\\ClienteService.cs",
+              "RelativeDocumentMoniker": "Services\\ClienteService.cs",
+              "ToolTip": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Services\\ClienteService.cs",
+              "RelativeToolTip": "Services\\ClienteService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:21:44.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\lidlo\\source\\repos\\Comercio\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T10:33:12.602Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
